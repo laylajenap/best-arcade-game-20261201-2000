@@ -1,0 +1,30 @@
+/* GLOWTIDE — page chrome around the canvas. The game itself is the canvas. */
+* { box-sizing: border-box; }
+html, body { margin: 0; padding: 0; background: #020812; }
+body {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-family: system-ui, -apple-system, "Segoe UI", sans-serif;
+  color: #d8f6ff;
+}
+.stage {
+  width: min(1280px, 100vw);
+  padding: 8px;
+}
+#game {
+  display: block;
+  width: 100%;
+  height: auto;
+  border-radius: 10px;
+  box-shadow: 0 0 60px rgba(77, 232, 255, 0.18), 0 0 0 1px rgba(77, 232, 255, 0.25);
+  cursor: crosshair;
+  background: #04101f;
+}
+.hint {
+  margin: 10px 4px 0;
+  font-size: 14px;
+  color: #8fd8ff;
+  text-align: center;
+}
